@@ -1,0 +1,718 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AstroCode | أستروكود للبرمجة</title>
+  <link rel="website icon" type="png" href="assets/logo-astrocode-dark.svg">
+
+  <!-- خطوط (اختيارية حالياً، نضبطها لاحقاً في CSS) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5 CSS -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+    integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+    crossorigin="anonymous"
+  >
+  <link rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+
+  <!-- ملف التنسيقات الخاص بك -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="theme-dark lang-ar-active">
+
+  <!-- ============ Navbar ============ -->
+  <nav class="navbar navbar-expand-lg main-navbar fixed-top">
+    <div class="container">
+      <!-- الشعار -->
+        <a class="navbar-brand d-flex align-items-center fw-bold" href="#hero">
+        <!-- لوقو اللايت -->
+        <img src="assets/logo-astrocode-dark.svg"
+            alt="AstroCode logo"
+            class="me-2 brand-logo logo-light">
+
+        <!-- لوقو الدارك (الأبيض) -->
+        <img src="assets/logo-astrocode-white.svg"
+            alt="AstroCode logo white"
+            class="me-2 brand-logo logo-dark">
+
+        <span class="lang-ar">أستروكود</span>
+        <span class="lang-en d-none">AstroCode</span>
+        </a>
+
+      <!-- زر القائمة للجوال -->
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar" aria-controls="mainNavbar" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <!-- الروابط -->
+      <div class="collapse navbar-collapse" id="mainNavbar">
+        <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+          <li class="nav-item">
+            <a class="nav-link active" href="#hero">
+              <span class="lang-ar">الرئيسية</span>
+              <span class="lang-en d-none">Home</span>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#about">
+              <span class="lang-ar">من نحن</span>
+              <span class="lang-en d-none">About</span>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#services">
+              <span class="lang-ar">الخدمات</span>
+              <span class="lang-en d-none">Services</span>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#portfolio">
+              <span class="lang-ar">الأعمال</span>
+              <span class="lang-en d-none">Portfolio</span>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#contact">
+              <span class="lang-ar">تواصل</span>
+              <span class="lang-en d-none">Contact</span>
+            </a>
+          </li>
+        </ul>
+
+        <!-- أزرار اللغة + الوضع -->
+        <div class="d-flex align-items-center gap-2">
+          <!-- زر تبديل اللغة -->
+          <button id="langToggleBtn" class="btn btn-sm btn-outline-light">
+            <span class="lang-ar">EN</span>
+            <span class="lang-en d-none">AR</span>
+          </button>
+
+          <!-- زر تبديل الدارك/لايت -->
+          <button id="themeToggleBtn" class="btn btn-sm btn-outline-light" type="button">
+            🌙
+          </button>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Spacer بسيط عشان ما يغطي الهيرو بالنافبار الثابت -->
+  <div class="pt-5"></div>
+
+  <!-- ============ Hero Section ============ -->
+  <section id="hero" class="py-5">
+    <div class="container">
+      <div class="row align-items-center">
+<!-- النص -->
+<div class="col-md-6 mb-4 mb-md-0">
+  <div class="hero-badge mb-3">
+    <span class="lang-ar">مؤسسة أستروكود للبرمجة</span>
+    <span class="lang-en d-none">AstroCode Software Development</span>
+  </div>
+
+  <h1 class="mb-3 hero-title">
+    <span class="lang-ar">
+      نبني حضورك الرقمي خطوة بخطوة
+    </span>
+    <span class="lang-en d-none">
+      We build your digital presence step by step
+    </span>
+  </h1>
+
+  <p class="mb-4 hero-subtitle">
+    <span class="lang-ar">
+      في أستروكود نبدأ من الأساسيات: مواقع تعريفية وبورتفوليو بسيطة توضّح فكرتك
+      وتسهّل على العملاء الوصول لك، مع مراعاة أن يكون البناء مرتبًا بحيث يمكن
+      توسيع الموقع مستقبلًا لو أصبح مشروعك أكبر.
+    </span>
+    <span class="lang-en d-none">
+      At AstroCode, we start with the essentials: simple landing and portfolio sites
+      that clarify your idea and make it easier for clients to reach you, while
+      keeping the structure clean so your site can expand later as your project grows.
+    </span>
+  </p>
+
+  <div class="d-flex flex-wrap gap-2">
+    <a href="#contact" class="btn btn-primary">
+      <span class="lang-ar">اطلب موقعك الآن</span>
+      <span class="lang-en d-none">Request your website</span>
+    </a>
+    <a href="#portfolio" class="btn btn-outline-secondary">
+      <span class="lang-ar">شاهد أعمالنا</span>
+      <span class="lang-en d-none">View portfolio</span>
+    </a>
+  </div>
+
+  <div class="d-flex flex-wrap gap-3 mt-3 hero-meta">
+    <div class="hero-meta-item">
+      <span class="lang-ar">مناسب للمستقلين والمشاريع الصغيرة</span>
+      <span class="lang-en d-none">Ideal for freelancers and small projects</span>
+    </div>
+    <div class="hero-meta-item">
+      <span class="lang-ar">موقعك الأول اليوم… وقاعدة جاهزة لتطوير خصائص إضافية في المستقبل</span>
+      <span class="lang-en d-none">
+        Your first website today… a solid base to add more features in the future
+      </span>
+    </div>
+  </div>
+</div>
+
+
+        <!-- صورة / رسمة جانبية -->
+<div class="col-md-6 text-center">
+  <div class="hero-visual mx-auto">
+    <!-- المدارات -->
+    <div class="hero-orbit hero-orbit-lg"></div>
+    <div class="hero-orbit hero-orbit-sm"></div>
+
+    <!-- المسار المتحرك للكوكب الكبير على المدار الأبيض -->
+    <div class="hero-orbit-track hero-orbit-track-lg">
+      <div class="hero-planet"></div>
+    </div>
+
+    <!-- المسار المتحرك للكوكب الصغير الرمادي على المدار الأصفر -->
+    <div class="hero-orbit-track hero-orbit-track-sm">
+      <div class="hero-planet hero-planet-small"></div>
+    </div>
+  </div>
+</div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ About Section ============ -->
+<section id="about" class="py-5 section-alt">
+  <div class="container">
+    <h2 class="mb-4">
+      <span class="lang-ar">&lt;من_نحن /&gt;</span>
+      <span class="lang-en d-none">&lt;About /&gt;</span>
+    </h2>
+
+    <div class="row gy-4 align-items-start">
+      <!-- النص الرئيسي -->
+      <div class="col-lg-7">
+        <p class="about-text lang-ar">
+          أستروكود مؤسسة برمجية ناشئة تهتم ببناء حضور رقمي أوّل لعملائها، من خلال
+          مواقع تعريفية وبورتفوليو مرتّبة تساعدهم على عرض فكرتهم أو خدماتهم بطريقة
+          بسيطة ومباشرة.
+        </p>
+        <p class="about-text lang-ar">
+          نركّز في هذه المرحلة على مشاريع أمامية (Front-end) باستخدام
+          <strong>HTML • CSS • Bootstrap</strong>، مع تنظيم الكود والتصميم بحيث يمكن
+          تطوير الموقع لاحقًا وإضافة خصائص أو ربطه بأنظمة خلفية حسب حاجة العميل.
+        </p>
+
+        <p class="about-text lang-en d-none">
+          AstroCode is an emerging software studio focused on creating an initial
+          digital presence for its clients, through structured landing and portfolio
+          websites that help them present their ideas or services in a simple,
+          direct way.
+        </p>
+        <p class="about-text lang-en d-none">
+          At this stage, we focus on front-end projects using
+          <strong>HTML, CSS and Bootstrap</strong>, organizing the code and design
+          so the site can later be extended with new features or connected to
+          back-end systems as needed.
+        </p>
+      </div>
+
+      <!-- بطاقات جانبية تعريفية -->
+      <div class="col-lg-5">
+        <div class="about-panel">
+          <!-- ما الذي نقدمه الآن؟ -->
+          <div class="about-tag">
+            <span class="lang-ar">ما الذي نقدمه الآن؟</span>
+            <span class="lang-en d-none">What we offer now</span>
+          </div>
+
+          <ul class="about-list">
+            <li>
+              <span class="about-dot"></span>
+              <span class="lang-ar">تصميم صفحة تعريفية بسيطة توضّح من أنت وما الذي تقدمه.</span>
+              <span class="lang-en d-none">
+                Designing a simple landing page that explains who you are and what you offer.
+              </span>
+            </li>
+            <li>
+              <span class="about-dot"></span>
+              <span class="lang-ar">إنشاء بورتفوليو يعرض نماذج من أعمالك أو مشاريعك.</span>
+              <span class="lang-en d-none">
+                Creating a portfolio that showcases samples of your work or projects.
+              </span>
+            </li>
+            <li>
+              <span class="about-dot"></span>
+              <span class="lang-ar">تحسين شكل وترتيب مواقع موجودة وجعلها أوضح وأسهل للزائر.</span>
+              <span class="lang-en d-none">
+                Enhancing the look and structure of existing websites to make them clearer and easier to use.
+              </span>
+            </li>
+          </ul>
+
+          <!-- رؤيتنا لاحقًا / إلى أين نتجه؟ -->
+          <div class="about-tag mt-3">
+            <span class="lang-ar">إلى أين نتجه؟</span>
+            <span class="lang-en d-none">Where we’re heading</span>
+          </div>
+
+          <p class="about-text-small lang-ar mb-0">
+            نخطّط للتدرّج من تنفيذ المواقع البسيطة إلى بناء أنظمة ويب متكاملة،
+            مع المحافظة على نفس الأسلوب الهادئ والواضح في التصميم والتجربة.
+          </p>
+          <p class="about-text-small lang-en d-none mb-0">
+            We plan to gradually move from simple websites to full web systems,
+            while keeping the same calm and clear approach in design and user experience.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+  <!-- ============ Services Section ============ -->
+<section id="services" class="py-5">
+  <div class="container">
+    <!-- عنوان القسم -->
+    <div class="d-flex flex-column flex-md-row justify-content-between align-items-md-center mb-4">
+      <div>
+        <h2 class="mb-2">
+          <span class="lang-ar">&lt;الخدمات /&gt;</span>
+          <span class="lang-en d-none">&lt;Services /&gt;</span>
+        </h2>
+        <p class="services-intro lang-ar mb-0">
+          حلول بسيطة وواضحة لبناء موقعك الأول أو تحسين موقع موجود، بخطوات قليلة وتواصل مباشر.
+        </p>
+        <p class="services-intro lang-en d-none mb-0">
+          Simple, clear services to build your first website or improve an existing one, with direct communication.
+        </p>
+      </div>
+    </div>
+
+    <!-- بطاقات الخدمات -->
+    <div class="row g-4">
+      <!-- خدمة 1 -->
+      <div class="col-md-4">
+        <div class="card service-card h-100">
+          <div class="card-body">
+            <div class="service-icon">🪐</div>
+
+            <div class="service-tag mb-2">
+              <span class="lang-ar">للأفراد والمستقلين</span>
+              <span class="lang-en d-none">For individuals & freelancers</span>
+            </div>
+
+            <h5 class="card-title">
+              <span class="lang-ar">مواقع بورتفوليو شخصية</span>
+              <span class="lang-en d-none">Personal portfolio websites</span>
+            </h5>
+
+            <p class="card-text lang-ar">
+              بورتفوليو مخصص لك يعرض من أنت وماذا تقدّم، مع ترتيب بسيط للأقسام
+              ليسهّل على العميل فهمك والتواصل معك بسرعة.
+            </p>
+            <p class="card-text lang-en d-none">
+              A tailored portfolio that shows who you are and what you offer,
+              with a simple section structure that makes it easier for clients
+              to understand you and contact you quickly.
+            </p>
+
+            <ul class="service-list">
+              <li class="lang-ar">قسم تعريفي عنك + طريقة التواصل.</li>
+              <li class="lang-ar">مساحة لعرض أعمال أو روابط خارجية.</li>
+              <li class="lang-en d-none">About section plus contact details.</li>
+              <li class="lang-en d-none">Space to showcase projects or external links.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- خدمة 2 -->
+      <div class="col-md-4">
+        <div class="card service-card h-100">
+          <div class="card-body">
+            <div class="service-icon">🚀</div>
+
+            <div class="service-tag mb-2">
+              <span class="lang-ar">للمشاريع الصغيرة</span>
+              <span class="lang-en d-none">For small projects</span>
+            </div>
+
+            <h5 class="card-title">
+              <span class="lang-ar">مواقع تعريفية للمشاريع والمؤسسات</span>
+              <span class="lang-en d-none">Landing pages for small businesses</span>
+            </h5>
+
+            <p class="card-text lang-ar">
+              موقع تعريفي مصمم للمشاريع الصغيرة، يركّز على شرح فكرتكم للزائر
+              بأسلوب بسيط، مع إبراز أهم ما يهم العميل قبل أن يتواصل معكم.
+            </p>
+            <p class="card-text lang-en d-none">
+              An informational site designed for small projects, focusing on
+              explaining your concept to visitors in a simple way, while
+              highlighting what matters most to clients before they contact you.
+            </p>
+
+            <ul class="service-list">
+              <li class="lang-ar">أقسام: من نحن، الخدمات، تواصل.</li>
+              <li class="lang-ar">تصميم بسيط جاهز للتطوير لاحقًا.</li>
+              <li class="lang-en d-none">Sections: About, Services, Contact.</li>
+              <li class="lang-en d-none">Simple design, ready to scale later.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- خدمة 3 -->
+      <div class="col-md-4">
+        <div class="card service-card h-100">
+          <div class="card-body">
+            <div class="service-icon">✨</div>
+
+            <div class="service-tag mb-2">
+              <span class="lang-ar">مواقع موجودة مسبقًا</span>
+              <span class="lang-en d-none">Existing websites</span>
+            </div>
+
+            <h5 class="card-title">
+              <span class="lang-ar">تحسين وتلميع مواقع قائمة</span>
+              <span class="lang-en d-none">Improving existing websites</span>
+            </h5>
+
+            <p class="card-text lang-ar">
+              تعديل الواجهات الحالية لموقعك من ناحية الألوان، المسافات،
+              وترتيب المحتوى، ليبدو أكثر احترافية ويقدّم تجربة أفضل للزوار.
+            </p>
+            <p class="card-text lang-en d-none">
+              Refining your site’s existing interfaces in terms of colors,
+              spacing, and content structure so it looks more professional
+              and offers a better experience for visitors.
+            </p>
+
+            <ul class="service-list">
+              <li class="lang-ar">مراجعة الصفحة الرئيسية والعناوين.</li>
+              <li class="lang-ar">اقتراحات عملية لتحسين تجربة المستخدم.</li>
+              <li class="lang-en d-none">Reviewing the main page and headings.</li>
+              <li class="lang-en d-none">Practical suggestions to improve UX.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+  <!-- ============ Portfolio Section ============ -->
+<section id="portfolio" class="py-5 section-alt">
+  <div class="container">
+    <!-- عنوان + وصف -->
+    <div class="d-flex flex-column flex-md-row justify-content-between align-items-md-center mb-4">
+      <div>
+        <h2 class="mb-2">
+          <span class="lang-ar">&lt;الأعمال /&gt;</span>
+          <span class="lang-en d-none">&lt;Portfolio /&gt;</span>
+        </h2>
+        <p class="portfolio-intro lang-ar mb-0">
+          أمثلة على مشاريع ويب ساعدنا من خلالها عملاءنا على بناء حضور رقمي أولي يناسب طبيعة كل نشاط.
+        </p>
+        <p class="portfolio-intro lang-en d-none mb-0">
+          Examples of web projects where we helped our clients build an initial digital presence that fits each business.
+        </p>
+      </div>
+    </div>
+
+    <!-- شبكة الأعمال -->
+    <div class="row g-4">
+      <!-- مشروع 1: مؤسسة جبل شاع -->
+      <div class="col-md-6">
+        <div class="card portfolio-card h-100">
+          <div class="portfolio-thumb">
+            <img
+              src="assets/imgPortfolio/portfolio-jabalshaa.png"
+              alt="موقع مؤسسة جبل شاع للاستثمار والتطوير العقاري"
+              class="portfolio-img"
+            />
+            <div class="portfolio-tag">
+              <span class="lang-ar">مؤسسة عقارية</span>
+              <span class="lang-en d-none">Real estate company</span>
+            </div>
+            <div class="portfolio-thumb-overlay">
+              <span class="lang-ar">واجهة تعريفية لمؤسسة جبل شاع</span>
+              <span class="lang-en d-none">Intro homepage for Jabal Shaa</span>
+            </div>
+          </div>
+          <div class="card-body">
+            <h5 class="card-title">
+              <span class="lang-ar">موقع مؤسسة جبل شاع للاستثمار والتطوير العقاري</span>
+              <span class="lang-en d-none">Jabal Shaa Real Estate & Development website</span>
+            </h5>
+            <p class="card-text lang-ar">
+              موقع تعريفي لمؤسسة جبل شاع للاستثمار والتطوير العقاري، يركّز على بناء صورة مهنية للمؤسسة،
+              ويقدّم معلومات أساسية عن نشاطها في سوق العقار.
+            </p>
+            <p class="card-text lang-en d-none">
+              An informational website for Jabal Shaa Real Estate & Development, focused on building
+              a professional image for the company and presenting key information about its activity
+              in the real estate market.
+            </p>
+            <div class="portfolio-meta">
+              <a href="https://www.jabalshaa.com/" target="_blank" rel="noopener noreferrer">
+                <span class="lang-ar">زيارة الموقع</span>
+                <span class="lang-en d-none">Visit website</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- مشروع 2: كوتش عواطف -->
+      <div class="col-md-6">
+        <div class="card portfolio-card h-100">
+          <div class="portfolio-thumb">
+            <img
+              src="assets/imgPortfolio/portfolio-coachawatef.png"
+              alt="موقع كوتش عواطف لخدمات التدريب والتغذية"
+              class="portfolio-img"
+            />
+            <div class="portfolio-tag">
+              <span class="lang-ar">بورتفوليو مدربة رياضية</span>
+              <span class="lang-en d-none">Fitness coach portfolio</span>
+            </div>
+            <div class="portfolio-thumb-overlay">
+              <span class="lang-ar">واجهة رئيسية لخدمات التدريب والتغذية</span>
+              <span class="lang-en d-none">Main page for coaching & nutrition services</span>
+            </div>
+          </div>
+          <div class="card-body">
+            <h5 class="card-title">
+              <span class="lang-ar">موقع شخصي لكوتش عواطف (Coach Awatef)</span>
+              <span class="lang-en d-none">Coach Awatef personal website</span>
+            </h5>
+            <p class="card-text lang-ar">
+              تصميم صفحة رئيسية لمدربة رياضية تبرز رسالتها، الخدمات التي تقدّمها، ونبذة عن شهاداتها،
+              مع زر واضح لطلب الخدمات أو بدء التواصل.
+            </p>
+            <p class="card-text lang-en d-none">
+              A main page for a fitness coach that highlights her message, services, and certifications,
+              with a clear call-to-action button to request services or start contact.
+            </p>
+            <div class="portfolio-meta">
+              <a href="https://www.coachawatef.com/" target="_blank" rel="noopener noreferrer">
+                <span class="lang-ar">زيارة الموقع</span>
+                <span class="lang-en d-none">Visit website</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+  <!-- ============ Contact Section ============ -->
+<section id="contact" class="py-5">
+  <div class="container">
+    <div class="row g-4 contact-wrapper">
+      <!-- نص تعريفي + واتساب + إيميل -->
+      <div class="col-lg-5">
+        <h2 class="mb-3">
+          <span class="lang-ar">&lt;تواصل_معنا /&gt;</span>
+          <span class="lang-en d-none">&lt;Contact /&gt;</span>
+        </h2>
+
+        <p class="contact-intro lang-ar">
+          إذا كنت ترغب في إنشاء موقع بسيط لمشروعك أو بورتفوليو خاص بك،
+          اكتب لنا فكرة الموقع، ونوع الخدمة التي تبحث عنها، وسنعود إليك بأقرب وقت.
+        </p>
+        <p class="contact-intro lang-en d-none">
+          If you’d like to create a simple website or portfolio, tell us about your idea
+          and the type of service you’re looking for, and we’ll get back to you as soon as possible.
+        </p>
+
+        <ul class="contact-list mt-3">
+          <li>
+            <span class="contact-dot"></span>
+            <span class="lang-ar">مواقع بورتفوليو شخصية.</span>
+            <span class="lang-en d-none">Personal portfolio websites.</span>
+          </li>
+          <li>
+            <span class="contact-dot"></span>
+            <span class="lang-ar">مواقع تعريفية للمشاريع الصغيرة.</span>
+            <span class="lang-en d-none">Simple landing pages for small projects.</span>
+          </li>
+          <li>
+            <span class="contact-dot"></span>
+            <span class="lang-ar">تحسين تصميم واجهات قائمة.</span>
+            <span class="lang-en d-none">UI refinement for existing sites.</span>
+          </li>
+        </ul>
+
+        <!-- قنوات التواصل المباشرة -->
+        <div class="contact-channels mt-4">
+          <a href="https://wa.me/966500411941" target="_blank" class="contact-channel">
+            <i class="bi bi-whatsapp"></i>
+            <span>0500411941</span>
+          </a>
+          <p class="contact-channel">
+            <i class="bi bi-envelope"></i>
+            <span>wasan@astrocode.sa</span>
+          </p>
+        </div>
+      </div>
+
+      <!-- نموذج التواصل -->
+      <div class="col-lg-7">
+        <div class="card contact-card">
+          <div class="card-body">
+            <form id="contactForm" action="https://formsubmit.co/wasan@astrocode.sa" method="POST">
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <label class="form-label">
+                    <span class="lang-ar">الاسم</span>
+                    <span class="lang-en d-none">Name</span>
+                  </label>
+                  <input type="text" id="contactName" name="name" class="form-control" required>
+                </div>
+
+                <div class="col-md-6">
+                  <label class="form-label">
+                    <span class="lang-ar">البريد الإلكتروني</span>
+                    <span class="lang-en d-none">Email</span>
+                  </label>
+                  <input type="email" id="contactEmail" name="email" class="form-control" required>
+                </div>
+
+                <div class="col-md-6">
+                  <label class="form-label">
+                    <span class="lang-ar">نوع الموقع المطلوب</span>
+                    <span class="lang-en d-none">Type of website</span>
+                  </label>
+<select id="contactType" name="type" class="form-select" required>
+  <option value="portfolio">بورتفوليو شخصي</option>
+  <option value="landing">موقع تعريفي لمشروع صغير</option>
+  <option value="improve">تحسين موقع موجود</option>
+</select>
+
+                </div>
+
+                <div class="col-md-6">
+                  <label class="form-label">
+                    <span class="lang-ar">رابط (إن وجد)</span>
+                    <span class="lang-en d-none">Link (if any)</span>
+                  </label>
+                  <input type="url" id="contactLink" name="link" class="form-control" placeholder="https://">
+                </div>
+
+                <div class="col-12">
+                  <label class="form-label">
+                    <span class="lang-ar">الفكرة أو الملاحظات</span>
+                    <span class="lang-en d-none">Idea / notes</span>
+                  </label>
+                  <textarea rows="4" id="contactMessage" name="message" class="form-control" required></textarea>
+                </div>
+
+                <div class="col-12 d-flex justify-content-between align-items-center">
+                  <button type="submit" class="btn btn-primary" id="cf_submit">
+                    <span class="lang-ar">إرسال الطلب</span>
+                    <span class="lang-en d-none">Send request</span>
+                  </button>
+                </div>
+              </div>
+
+              <!-- رسالة نجاح -->
+              <div id="contactSuccess" class="alert alert-success mt-3 d-none">
+                <span class="lang-ar">تم استلام طلبك بنجاح. سنعود إليك في أقرب وقت.</span>
+                <span class="lang-en d-none">Your request has been received. We’ll get back to you soon.</span>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+  <!-- ============ Footer ============ -->
+<footer class="py-4 mt-4">
+  <div class="container">
+    <div class="row align-items-center gy-3">
+      <!-- تعريف بسيط -->
+      <div class="col-md-6">
+        <div class="d-flex flex-column gap-1">
+          <div class="footer-brand">
+            <span class="lang-ar">أستروكود للبرمجة</span>
+            <span class="lang-en d-none">AstroCode Software Studio</span>
+          </div>
+          <div class="footer-text lang-ar">
+            نساعدك على بناء حضور رقمي أوّل من خلال مواقع شخصية وتعريفية
+            مرتّبة وسهلة الاستخدام.
+          </div>
+          <div class="footer-text lang-en d-none">
+            We help you build your first digital presence through clean, easy-to-use
+            personal and business websites.
+          </div>
+        </div>
+      </div>
+
+      <!-- روابط تنقّل سريعة -->
+      <div class="col-md-4">
+        <nav class="footer-nav d-flex flex-wrap gap-3">
+          <a href="#hero" class="footer-link">
+            <span class="lang-ar">الرئيسية</span>
+            <span class="lang-en d-none">Home</span>
+          </a>
+          <a href="#about" class="footer-link">
+            <span class="lang-ar">من نحن</span>
+            <span class="lang-en d-none">About</span>
+          </a>
+          <a href="#services" class="footer-link">
+            <span class="lang-ar">الخدمات</span>
+            <span class="lang-en d-none">Services</span>
+          </a>
+          <a href="#portfolio" class="footer-link">
+            <span class="lang-ar">الأعمال</span>
+            <span class="lang-en d-none">Portfolio</span>
+          </a>
+          <a href="#contact" class="footer-link">
+            <span class="lang-ar">تواصل</span>
+            <span class="lang-en d-none">Contact</span>
+          </a>
+        </nav>
+      </div>
+
+      <!-- حقوق بسيطة -->
+      <div class="col-md-2 text-md-end">
+        <div class="footer-meta">
+          <span class="lang-ar">
+            © <span id="footerYear"></span> أستروكود. جميع الحقوق محفوظة.
+          </span>
+          <span class="lang-en d-none">
+            © <span id="footerYearEn"></span> AstroCode. All rights reserved.
+          </span>
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+
+  <!-- Bootstrap JS Bundle -->
+  <script
+    src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+    crossorigin="anonymous"
+  ></script>
+
+  <!-- ملف الجافاسكربت الخاص بك -->
+  <script src="script.js"></script>
+</body>
+</html>
