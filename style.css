@@ -456,6 +456,96 @@ section h2 {
 }
 
 /* =========================
+   Pricing Section
+   ========================= */
+.pricing-intro { 
+  font-size: 0.95rem; 
+  color: var(--text-muted);
+}
+
+.pricing-card {
+  border-radius: 16px;
+  overflow: hidden;
+}
+
+.pricing-badge{
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.2rem 0.6rem;
+  border-radius: 999px;
+  background-color: var(--primary-soft);
+  color: var(--primary);
+  font-size: 0.78rem;
+  font-weight: 500;
+  font-family: "Courier Prime", "Tajawal", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+.pricing-badge::before{
+  content: "";
+  width: 7px;
+  height: 7px;
+  border-radius: 999px;
+  background-color: var(--accent);
+}
+
+.pricing-price{
+  margin-top: 0.35rem;
+  font-size: 0.95rem;
+  color: var(--text-main);
+}
+
+.pricing-list{
+  list-style: none;
+  padding: 0;
+  margin: 0.75rem 0 0;
+  color: var(--text-muted);
+  font-size: 0.88rem;
+}
+
+.pricing-list li{
+  position: relative;
+  padding-inline-start: 1.1rem;
+  margin-bottom: 0.35rem;
+}
+
+.pricing-list li::before{
+  content: "";
+  position: absolute;
+  top: 0.55rem;
+  inset-inline-start: 0;
+  width: 6px;
+  height: 6px;
+  border-radius: 999px;
+  background-color: var(--accent);
+}
+
+.pricing-featured{
+  outline: 2px solid rgba(255, 209, 102, 0.35);
+  box-shadow: 0 18px 50px rgba(15, 23, 42, 0.18);
+}
+
+.pricing-notes{
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+.pricing-subtext{
+  opacity: .85;
+  font-size: .95rem;
+  line-height: 1.6;
+}
+
+#pricing .btn-primary{
+  background-color: var(--primary);
+  border-color: var(--primary);
+}
+
+#pricing .btn-primary:hover{
+  background-color: #4338ca;
+  border-color: #4338ca;
+}
+/* =========================
    Cards (الخدمات + الأعمال)
    ========================= */
 
@@ -481,6 +571,16 @@ body.theme-dark .card,
 body.theme-dark .card-title,
 body.theme-dark .card-text {
   color: var(--text-main);
+}
+
+#portfolio .portfolio-meta a{
+  color: var(--purple-color) !important;
+  font-weight: 600;
+}
+
+#portfolio .portfolio-meta a:hover{
+  opacity: .9;
+  text-decoration: underline;
 }
 
 /* =========================
